@@ -24,12 +24,16 @@ A full-stack Netflix clone built with **React JS** and **Firebase**, replicating
 
 ## 📸 Screenshots
 
-| Login Page | Home Page | Movie Details |
-|------------|-----------|----------------|
-| <img width="953" height="826" alt="image" src="https://github.com/user-attachments/assets/6e862cbc-f963-4029-8fe1-1c728f5f5d55" />
- | <img width="1567" height="824" alt="image" src="https://github.com/user-attachments/assets/de9256c8-6f85-4182-b0a9-5f6617008d7a" />
- | <img width="1570" height="849" alt="image" src="https://github.com/user-attachments/assets/2e75d43e-e3d9-476d-83e4-2761b35983a5" />
- |
+## Login Page   
+
+<img width="953" height="826" alt="image" src="https://github.com/user-attachments/assets/6e862cbc-f963-4029-8fe1-1c728f5f5d55" />
+
+## Home Page
+ <img width="1567" height="824" alt="image" src="https://github.com/user-attachments/assets/de9256c8-6f85-4182-b0a9-5f6617008d7a" />
+
+ ## Movie Details
+ <img width="1570" height="849" alt="image" src="https://github.com/user-attachments/assets/2e75d43e-e3d9-476d-83e4-2761b35983a5" />
+ 
 
 ## ⚙️ Installation & Setup
 
